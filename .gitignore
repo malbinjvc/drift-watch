@@ -1,0 +1,11 @@
+target/
+.lein-*
+.nrepl-port
+*.jar
+.env
+.cpcache/
+.clj-kondo/
+.lsp/
+pom.xml
+pom.xml.asc
+*.class
